@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I’m Luis 👋
 
-<!--
-**devlbolivar/devlbolivar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Software Engineer focused on building clean, scalable, user-friendly web applications.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on: web apps and products with React + TypeScript
+- 🌱 I’m currently learning: AWS and AI/automation workflows
+- 👯 I’m looking to collaborate on: small-to-medium projects with a strong focus on UX and maintainability
+- 🤔 I’m looking for help with: best practices for cloud architecture and scalable deployments
+- 💬 Ask me about: React, TypeScript, frontend architecture, performance, and UI patterns
+- 📫 How to reach me: LinkedIn (add link) | Email (add email)
+- 😄 Pronouns: he/him
+- ⚡ Fun fact: I can’t see a misaligned button without wanting to fix it. It’s a condition. 😄
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+**Frontend:** React, TypeScript, JavaScript  
+**Backend:** Node.js  
+**Data:** PostgreSQL, MySQL, MongoDB  
+**DevOps:** Docker, Kubernetes, Linux, Git  
+**AI:** LangGraph, LLM tooling
+
